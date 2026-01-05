@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HMS | Hospital Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= VIDEO HERO ================= -->
+<section class="hero">
+
+  <!-- Background Video -->
+  <video autoplay muted loop class="hero-video">
+    <source src="https://assets.mixkit.co/videos/33734/33734-720.mp4" type="video/mp4">
+  </video>
+
+  <!-- Overlay -->
+  <div class="hero-overlay"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navbar-expand-lg navbar-dark hero-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://cdn.logojoy.com/wp-content/uploads/2018/05/30162438/361.png" height="70">
+      </a>
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Discover</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Find Hospital</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Medical Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Health Library</a></li>
+        <li class="nav-item">
+          <span class="nav-link emergency">
+            <i class="bi bi-telephone-fill"></i> 1066
+          </span>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  
+
+  <!-- ================= SEARCH ================= -->
+  <div class="hero-content container text-center">
+    <h1>India’s Trusted Hospital Network</h1>
+    <p>Search doctors, specialities & hospitals</p>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search for Doctors & Specialities...">
+      <button><i class="bi bi-search"></i></button>
+    </div>
+  </div>
+
+  <!-- ================= ACTION CARDS ================= -->
+  <div class="action-cards container">
+    <div class="card-item">
+      <i class="bi bi-calendar-check"></i>
+      <span>Book Appointment</span>
+    </div>
+    <div class="card-item">
+      <i class="bi bi-hospital"></i>
+      <span>Find Hospital</span>
+    </div>
+    <div class="card-item">
+      <i class="bi bi-heart-pulse"></i>
+      <span>Book Health Check</span>
+    </div>
+    <div class="card-item">
+      <i class="bi bi-chat-dots"></i>
+      <span>Expert Opinion</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">What Our Patients & Doctors Say</h2>
+
+    <div class="row">
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “The HMS platform has significantly improved patient flow and
+            reduced waiting time in our hospital.”
+          </p>
+          <h5>Dr. Ramesh Kumar</h5>
+          <span>Senior Cardiologist</span>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “Appointment booking and patient records are now faster and more
+            secure than ever before.”
+          </p>
+          <h5>Anita Sharma</h5>
+          <span>Hospital Administrator</span>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="testimonial-card">
+          <p>
+            “A reliable system that helps doctors focus more on care and less
+            on paperwork.”
+          </p>
+          <h5>Dr. Mohan Verma</h5>
+          <span>General Physician</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= DOCTOR PROFILES ================= -->
+<section class="doctors-section">
+  <div class="container">
+    <h2 class="section-title">Our Specialist Doctors</h2>
+
+    <!-- Cardiology -->
+    <div class="speciality-block">
+      <div class="speciality-header">
+        <i class="bi bi-heart-pulse-fill"></i>
+        <div>
+          <h3>Cardiology</h3>
+          <p>Advanced care for heart conditions including angioplasty, bypass surgery, and preventive cardiology.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg">
+            <h5>Dr. Ramesh Kumar</h5>
+            <span>Senior Cardiologist</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg">
+            <h5>Dr. Anitha Rao</h5>
+            <span>Interventional Cardiologist</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Neurology -->
+    <div class="speciality-block">
+      <div class="speciality-header">
+        <i class="bi bi-lightning-charge-fill"></i>
+        <div>
+          <h3>Neurology</h3>
+          <p>Comprehensive treatment for brain and nervous system disorders including stroke and epilepsy.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg">
+            <h5>Dr. Mohan Verma</h5>
+            <span>Consultant Neurologist</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/women/65.jpg">
+            <h5>Dr. Pooja Nair</h5>
+            <span>Neuro Specialist</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Orthopedics -->
+    <div class="speciality-block">
+      <div class="speciality-header">
+        <i class="bi bi-universal-access"></i>
+        <div>
+          <h3>Orthopedics</h3>
+          <p>Expert care for bones, joints, spine, fractures, and joint replacement surgeries.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/men/58.jpg">
+            <h5>Dr. Arjun Singh</h5>
+            <span>Orthopedic Surgeon</span>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="doctor-card">
+            <img src="https://randomuser.me/api/portraits/women/38.jpg">
+            <h5>Dr. Sneha Kapoor</h5>
+            <span>Joint Replacement Specialist</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ================= CTA ================= -->
+<section class="cta-section">
+  <div class="container text-center">
+    <h2>Transform Your Hospital Experience Today</h2>
+    <p>
+      Join hundreds of hospitals using HMS to deliver better patient care and
+      operational excellence.
+    </p>
+    <div class="cta-buttons">
+      <a href="#" class="btn btn-primary btn-lg">Request a Demo</a>
+      <a href="#" class="btn btn-outline-light btn-lg ms-3">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h5>HMS</h5>
+        <p>
+          Hospital Management System designed to simplify healthcare operations
+          and enhance patient care.
+        </p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Doctors</a></li>
+          <li><a href="#">Hospitals</a></li>
+          <li><a href="#">Health Library</a></li>
+        </ul>
+      </div>
+
+
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <p>📞 Emergency: 1066</p>
+        <p>📧 support@hms.com</p>
+        <p>📍 India</p>
+      </div>
+
+    </div>
+
+    <hr>
+   
+</section>
+
+
+    <p class="text-center copyright">
+      © 2026 HMS – Hospital Management System. All Rights Reserved.
+    </p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
